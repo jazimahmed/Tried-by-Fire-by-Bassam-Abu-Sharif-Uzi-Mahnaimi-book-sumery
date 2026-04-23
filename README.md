@@ -1,119 +1,83 @@
-# 📖 Tried by Fire — Book Summary PDF Generator
+# 📖 Tried by Fire
+### *The Searing True Story of Two Men at the Heart of the Struggle Between the Arabs and the Jews*
 
-> A Python script that generates a professionally formatted, multi-page PDF summary of the book **"Tried by Fire: The Searing True Story of Two Men at the Heart of the Struggle Between the Arabs and the Jews"** by **Bassam Abu-Sharif & Uzi Mahnaimi** (Warner Books, 1995).
-
----
-
-## 📚 About the Book
-
-| Field | Details |
-|-------|---------|
-| **Title** | Tried by Fire |
-| **Authors** | Bassam Abu-Sharif & Uzi Mahnaimi |
-| **Publisher** | Warner Books |
-| **Published** | 1995 |
-| **Pages** | 320 |
-| **Genre** | Non-fiction, Political Biography, Middle East History |
-
-**Tried by Fire** tells the extraordinary true story of two men who spent most of their lives as enemies — one a Palestinian revolutionary and senior PLO adviser, the other a former Israeli military intelligence major — who met in London in 1988 and joined forces in pursuit of peace. Their intertwined life stories span 100 years of Arab-Jewish conflict, covering everything from the 1948 war to the Oslo Accords of 1993.
+**Authors:** Bassam Abu-Sharif & Uzi Mahnaimi  
+**Publisher:** Warner Books  
+**Published:** 1995  
+**Pages:** 320  
 
 ---
 
-## 📄 What the Generated PDF Contains
+## 📌 About This Repository
 
-The output PDF is **5–10 pages** and covers:
+This repository contains a **summarised version** of the book *Tried by Fire* by Bassam Abu-Sharif and Uzi Mahnaimi. It is intended for **educational and study purposes** — for readers who want to understand the book's key content, themes, and historical insights.
 
-1. **Overview** — What the book is about and why it matters
-2. **The Two Authors** — Bassam Abu-Sharif's journey from militant to peacemaker; Uzi Mahnaimi's background in Israeli intelligence
-3. **Historical Background** — 100 years of Arab-Israeli conflict as covered in the book
-4. **Key Themes** — Humanizing the enemy, the cost of violence, the evolution toward peace
-5. **The 1988 London Meeting** — The pivotal dinner that changed both men's lives
-6. **The Road to Oslo** — Behind-the-scenes account of the 1993 Israeli-Palestinian peace accords
-7. **Candid Revelations** — Insider accounts of assassinations, intelligence operations, and political secrets
-8. **Key Historical Figures** — Arafat, Rabin, Habash, Kanafani, and others
-9. **Significance & Legacy** — Why the book remains relevant today
-10. **Conclusion** — The book's core lesson about dialogue between enemies
+📄 **[Download the PDF Summary](./Tried_by_Fire_Summary.pdf)**
 
 ---
 
-## 🛠️ Requirements
+## 🗺️ What Is This Book About?
 
-- Python 3.7+
-- [ReportLab](https://www.reportlab.com/)
+*Tried by Fire* is a true story about two men who were born enemies — and chose to become partners for peace.
 
-Install dependencies:
+- **Bassam Abu-Sharif** was a Palestinian militant, a founding member of the Popular Front for the Liberation of Palestine (PFLP), and later a senior adviser and spokesman to PLO Chairman Yasser Arafat.
+- **Uzi Mahnaimi** was a major in Israeli military intelligence with deep connections to the Mossad.
 
-```bash
-pip install reportlab
-```
+In **1988**, the two men met in a restaurant in London and began an unlikely dialogue. Their book traces **100 years of Arab-Jewish conflict** through their own families and life experiences — from the 1948 war, through the hijackings and assassinations of the 1970s, all the way to the **Oslo Accords of 1993**.
 
 ---
 
-## 🚀 Usage
+## 📋 Summary Contents
 
-```bash
-python tried_by_fire_summary.py
-```
-
-The script will generate:
-
-```
-Tried_by_Fire_Summary.pdf
-```
-
-You can change the output path by editing the `OUTPUT` variable at the top of the script.
-
----
-
-## 🎨 PDF Features
-
-- Professional A4 layout with custom typography
-- Dark header cover block with title, subtitle, and authors
-- Section headings with decorative dividers
-- Justified body text for clean reading
-- Color-coded theme blocks and bullet lists
-- Footer with book metadata on every last page
+| # | Section |
+|---|---------|
+| 1 | Overview |
+| 2 | The Two Authors |
+| 3 | Historical Background — 100 Years of Conflict |
+| 4 | Key Themes |
+| 5 | The 1988 London Meeting — The Turning Point |
+| 6 | The Road to Oslo |
+| 7 | Candid Revelations |
+| 8 | Key Historical Figures |
+| 9 | Significance & Legacy |
+| 10 | Conclusion |
 
 ---
 
-## 📁 Project Structure
+## 👤 The Two Authors
 
-```
-.
-├── tried_by_fire_summary.py   # Main script
-├── README.md                  # This file
-└── Tried_by_Fire_Summary.pdf  # Generated output (after running the script)
-```
+**Bassam Abu-Sharif** — Born in Jerusalem, 1946. Former PFLP militant who survived a Mossad assassination attempt in 1972, losing an eye and several fingers. He later became one of Arafat's closest advisers and a key figure behind the Oslo peace process. One of the first Palestinian leaders to publicly support a two-state solution.
+
+**Uzi Mahnaimi** — Former major in Israeli military intelligence with Mossad ties, later a journalist and author. His honest, balanced co-authorship with a former Palestinian militant makes this book genuinely unique.
 
 ---
 
-## 💡 Key Themes of the Book
+## 💡 Key Themes
 
-- **Humanizing the enemy** — Both sides are shown as full human beings, not abstractions
-- **The personal cost of conflict** — Abu-Sharif lost an eye and fingers to a Mossad bomb; both men lived under constant threat
-- **Ideological transformation** — How two former enemies evolved toward a shared belief in negotiated peace
-- **Parallel lives** — The same historical events seen from two completely opposite vantage points
-- **The Oslo process** — Insider account of what made the 1993 accords possible
-
----
-
-## 👤 About the Authors
-
-**Bassam Abu-Sharif** (born 1946, Jerusalem) — Former PFLP member, senior adviser and spokesman to Yasser Arafat, early advocate of a two-state solution, and one of the architects of the Oslo peace process. Survived a Mossad assassination attempt in 1972.
-
-**Uzi Mahnaimi** — Former Israeli military intelligence major with ties to the Mossad. Later became a journalist covering the Middle East. His willingness to engage honestly with the Palestinian perspective makes this book uniquely balanced.
+- **Enemies becoming partners** — Two men from opposite sides of a century-long conflict choose dialogue
+- **The human cost of war** — Personal stories of loss, injury, exile, and grief on both sides
+- **Ideological transformation** — How individuals can change when they truly listen to the other side
+- **100 years of history** — The conflict traced through real family stories, not textbooks
+- **The Oslo Accords** — A rare insider account of how the 1993 peace deal was made possible
 
 ---
 
-## 📜 License
+## ⭐ Notable Quotes from Readers
 
-This project is for **educational and personal study purposes only**. The original book is copyrighted by the authors and Warner Books. Please support the authors by purchasing the original work.
+> *"Surprisingly candid... great book to understand the history of the Israel-Palestine conflict and the key players who helped build the Palestinian state."*  
+> — Goodreads reader
+
+> *"Details of assassinations and insider revelations you won't find anywhere else, and even more remarkable given it was published in 1995."*  
+> — Goodreads reader
 
 ---
 
-## 🌐 Find the Original Book
+## 📜 Disclaimer
 
+This summary is for **personal study and educational purposes only**. All rights to the original book belong to the authors and Warner Books. Please support the authors by purchasing the original.
+
+🛒 Find the original:
 - [Amazon](https://www.amazon.com/Tried-Fire-Bassam-Abu-Sharif/dp/0316914525)
-- [AbeBooks (used copies)](https://www.abebooks.com/9780316914529/Fire-Abu-Sharif-Bassam-0316914525/plp)
-- [WorldCat (library)](https://search.worldcat.org/title/37542758)
+- [AbeBooks](https://www.abebooks.com/9780316914529/Fire-Abu-Sharif-Bassam-0316914525/plp)
+- [WorldCat / Libraries](https://search.worldcat.org/title/37542758)
 -
